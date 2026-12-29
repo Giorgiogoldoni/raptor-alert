@@ -1,12 +1,12 @@
 {
   "IAEX": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 103.6,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 111.341,
-    "target_price": 120.218
+    "stop_price": 111.5995,
+    "target_price": 119.581
   },
   "TOF": {
     "tipo": "BUY1",
@@ -14,8 +14,8 @@
     "entry_price": 90.37,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 93.9613,
-    "target_price": 97.5274
+    "stop_price": 94.0086,
+    "target_price": 97.0128
   },
   "18MN": {
     "tipo": "NONE",
@@ -32,7 +32,7 @@
     "entry_price": 41.908,
     "entry_date": "21/12/2026",
     "entry_time": "23:09",
-    "stop_price": 42.3385,
+    "stop_price": 42.3141,
     "target_price": null
   },
   "CEB1": {
@@ -41,7 +41,7 @@
     "entry_price": 4.3895,
     "entry_date": "21/12/2026",
     "entry_time": "23:09",
-    "stop_price": 4.4556,
+    "stop_price": 4.4355,
     "target_price": null
   },
   "CEB4": {
@@ -50,35 +50,35 @@
     "entry_price": 6.482,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 6.6928,
-    "target_price": 7.2454
+    "stop_price": 6.7005,
+    "target_price": 7.074
   },
   "DBZB": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "ATTENZIONE",
     "entry_price": 209.14,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 209.2437,
+    "stop_price": 209.1487,
     "target_price": null
   },
   "EUNY": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 16.75,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 16.205,
-    "target_price": 17.03
+    "stop_price": 16.2371,
+    "target_price": 17.2958
   },
   "FTGM": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 24.62,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 25.9315,
-    "target_price": 28.882
+    "stop_price": 26.0565,
+    "target_price": 29.157
   },
   "IBC5": {
     "tipo": "",
@@ -86,26 +86,26 @@
     "entry_price": 5.2814,
     "entry_date": "15/12/2026",
     "entry_time": "03:41",
-    "stop_price": 5.2738,
+    "stop_price": 5.2733,
     "target_price": null
   },
   "IBCJ": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 32.005,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 35.9583,
-    "target_price": 37.3734
+    "stop_price": 36.0107,
+    "target_price": 38.9636
   },
   "IQQ9": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 20.98,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 19.0555,
-    "target_price": 19.081
+    "stop_price": 19.0649,
+    "target_price": 19.3502
   },
   "IQQF": {
     "tipo": "NONE",
@@ -113,7 +113,7 @@
     "entry_price": 77.68,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 76.7278,
+    "stop_price": 76.646,
     "target_price": null
   },
   "IS04": {
@@ -122,7 +122,7 @@
     "entry_price": 2.7425,
     "entry_date": "18/11/2026",
     "entry_time": "16:28",
-    "stop_price": 2.8808,
+    "stop_price": 2.8727,
     "target_price": null
   },
   "IS3C": {
@@ -131,17 +131,17 @@
     "entry_price": 68.97,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 64.0088,
+    "stop_price": 64.0013,
     "target_price": null
   },
   "IS3N": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 45.035,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 44.4642,
-    "target_price": null
+    "stop_price": 44.4653,
+    "target_price": 44.5214
   },
   "IS3U": {
     "tipo": "WATCH",
@@ -149,26 +149,26 @@
     "entry_price": 64.6,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 64.6238,
-    "target_price": 70.0124
+    "stop_price": 64.7714,
+    "target_price": 69.7772
   },
   "ISPA": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 36.98,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 39.7008,
-    "target_price": 42.2484
+    "stop_price": 39.7509,
+    "target_price": 42.6432
   },
   "IUSQ": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 99.29,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 107.1182,
-    "target_price": 115.6436
+    "stop_price": 107.3773,
+    "target_price": 115.7254
   },
   "IUSS": {
     "tipo": "NONE",
@@ -176,35 +176,35 @@
     "entry_price": 5.496,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 5.6896,
+    "stop_price": 5.6833,
     "target_price": null
   },
   "LCUJ": {
-    "tipo": "WATCH",
-    "uscita": "",
+    "tipo": "NONE",
+    "uscita": "STOP",
     "entry_price": 20.866,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 1910.2925,
-    "target_price": 8268.785
+    "stop_price": 3806.7629,
+    "target_price": null
   },
   "MJMT": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 147.2,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 146.0277,
-    "target_price": 151.6446
+    "stop_price": 146.1787,
+    "target_price": 151.3426
   },
   "QDVA": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 16.84,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 16.759,
-    "target_price": 18.82
+    "stop_price": 16.8733,
+    "target_price": 18.9034
   },
   "SPP5": {
     "tipo": "WATCH",
@@ -212,8 +212,8 @@
     "entry_price": 9.1972,
     "entry_date": "04/11/2026",
     "entry_time": "17:44",
-    "stop_price": 9.5883,
-    "target_price": 9.8352
+    "stop_price": 9.6013,
+    "target_price": 9.8326
   },
   "SPYX": {
     "tipo": "WATCH",
@@ -221,8 +221,8 @@
     "entry_price": 134.88,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 125.4949,
-    "target_price": 132.1702
+    "stop_price": 125.7511,
+    "target_price": 135.6778
   },
   "SXR1": {
     "tipo": "WATCH",
@@ -230,26 +230,26 @@
     "entry_price": 204.3,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 214.4176,
-    "target_price": 219.9148
+    "stop_price": 214.5341,
+    "target_price": 222.0818
   },
   "SXRT": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 233.7,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 242.5899,
-    "target_price": 253.8702
+    "stop_price": 242.932,
+    "target_price": 253.186
   },
   "SXRU": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 514.3,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 564.2893,
-    "target_price": 603.9214
+    "stop_price": 565.0056,
+    "target_price": 601.5888
   },
   "SXRW": {
     "tipo": "WATCH",
@@ -257,8 +257,8 @@
     "entry_price": 246.7,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 265.0586,
-    "target_price": 290.9828
+    "stop_price": 265.4217,
+    "target_price": 283.9566
   },
   "VGWE": {
     "tipo": "WATCH",
@@ -266,8 +266,8 @@
     "entry_price": 86.08,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 95.6269,
-    "target_price": 101.3662
+    "stop_price": 95.763,
+    "target_price": 101.814
   },
   "VUKG": {
     "tipo": "WATCH",
@@ -275,17 +275,17 @@
     "entry_price": 64.31,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 69.129,
-    "target_price": 75.342
+    "stop_price": 69.2375,
+    "target_price": 74.315
   },
   "XBAS": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 2.034,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 2.1392,
-    "target_price": null
+    "stop_price": 2.1396,
+    "target_price": 2.1648
   },
   "XCS3": {
     "tipo": "BUY1",
@@ -293,8 +293,8 @@
     "entry_price": 12.948,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 12.3566,
-    "target_price": 12.6668
+    "stop_price": 12.3617,
+    "target_price": 12.9566
   },
   "XCS4": {
     "tipo": "BUY2",
@@ -302,35 +302,35 @@
     "entry_price": 24.665,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 23.6904,
-    "target_price": 25.8342
+    "stop_price": 23.744,
+    "target_price": 25.832
   },
   "XD9E": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 143.745,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 145.0457,
-    "target_price": 150.3536
+    "stop_price": 145.1451,
+    "target_price": 150.6648
   },
   "XD9U": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 181.745,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 199.7254,
-    "target_price": 217.7992
+    "stop_price": 200.283,
+    "target_price": 217.284
   },
   "XDEM": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 77.9,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 77.708,
-    "target_price": 83.684
+    "stop_price": 77.9667,
+    "target_price": 84.0966
   },
   "XESD": {
     "tipo": "WATCH",
@@ -338,44 +338,44 @@
     "entry_price": 42.085,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 45.0536,
-    "target_price": 46.3778
+    "stop_price": 45.0819,
+    "target_price": 46.4262
   },
   "XGIN": {
     "tipo": "NONE",
-    "uscita": "USCITA",
+    "uscita": "ATTENZIONE",
     "entry_price": 219.79,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 215.5543,
+    "stop_price": 217.01,
     "target_price": null
   },
   "XMKA": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 9.468,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 8.7538,
-    "target_price": null
+    "stop_price": 8.754,
+    "target_price": 8.757
   },
   "XPQP": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 1.2794,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 1.2409,
-    "target_price": 1.2838
+    "stop_price": 1.2434,
+    "target_price": 1.3172
   },
   "XWEM": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 53.35,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 54.8207,
-    "target_price": 58.1486
+    "stop_price": 54.9472,
+    "target_price": 58.4956
   },
   "F701": {
     "tipo": "WATCH",
@@ -383,44 +383,44 @@
     "entry_price": 182.84,
     "entry_date": "27/04/2026",
     "entry_time": "11:44",
-    "stop_price": 189.8861,
-    "target_price": 193.7678
+    "stop_price": 190.0871,
+    "target_price": 205.6058
   },
   "F702": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 144.94,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 143.9439,
-    "target_price": 145.3722
+    "stop_price": 143.9775,
+    "target_price": 146.265
   },
   "F703": {
-    "tipo": "BUY1",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 184.0,
     "entry_date": "01/05/2026",
     "entry_time": "11:06",
-    "stop_price": 189.6248,
-    "target_price": 192.6704
+    "stop_price": 189.6539,
+    "target_price": 193.2122
   },
   "IUSN": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 8.504,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 9.3367,
-    "target_price": null
+    "stop_price": 9.1207,
+    "target_price": 9.8176
   },
   "IVAI": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 7.474,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 8.3782,
-    "target_price": 9.0196
+    "stop_price": 8.3998,
+    "target_price": 9.4234
   },
   "IVDF": {
     "tipo": "WATCH",
@@ -428,8 +428,8 @@
     "entry_price": 8.584,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 8.3689,
-    "target_price": 9.3922
+    "stop_price": 8.413,
+    "target_price": 9.652
   },
   "NQSE": {
     "tipo": "BUY1",
@@ -437,26 +437,26 @@
     "entry_price": 16.116,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 15.8183,
-    "target_price": 16.3874
+    "stop_price": 15.8274,
+    "target_price": 16.5312
   },
   "NTSZ": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 27.35,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 27.6537,
-    "target_price": 29.4126
+    "stop_price": 27.7148,
+    "target_price": 29.3804
   },
   "IEFM": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 1340.156,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 1287.0855,
-    "target_price": 1307.229
+    "stop_price": 1287.7405,
+    "target_price": 1310.1373
   },
   "A01U": {
     "tipo": "WATCH",
@@ -464,35 +464,35 @@
     "entry_price": 10.21,
     "entry_date": "23/12/2026",
     "entry_time": "14:55",
-    "stop_price": 10.1546,
-    "target_price": 10.3448
+    "stop_price": 10.1782,
+    "target_price": 10.2976
   },
   "ACT20": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 10.458,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 10.4427,
-    "target_price": 10.5966
+    "stop_price": 10.4448,
+    "target_price": 10.6644
   },
   "ACT60": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 11.016,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 11.4826,
-    "target_price": 12.0028
+    "stop_price": 11.4995,
+    "target_price": 12.041
   },
   "ACTEQ": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 11.854,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 12.6733,
-    "target_price": 13.7434
+    "stop_price": 12.6984,
+    "target_price": 13.6752
   },
   "ADLU": {
     "tipo": "",
@@ -500,7 +500,7 @@
     "entry_price": 8.37,
     "entry_date": "18/11/2026",
     "entry_time": "18:37",
-    "stop_price": 8.6618,
+    "stop_price": 8.6614,
     "target_price": null
   },
   "AEGE": {
@@ -509,7 +509,7 @@
     "entry_price": 4.571,
     "entry_date": "22/12/2026",
     "entry_time": "17:22",
-    "stop_price": 4.605,
+    "stop_price": 4.604,
     "target_price": null
   },
   "AGEB": {
@@ -518,17 +518,17 @@
     "entry_price": 137.33,
     "entry_date": "24/11/2026",
     "entry_time": "18:54",
-    "stop_price": 140.0224,
-    "target_price": 143.7952
+    "stop_price": 140.3739,
+    "target_price": 143.5422
   },
   "AGED": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 8.319,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 9.5419,
-    "target_price": 10.3252
+    "stop_price": 9.556,
+    "target_price": 10.204
   },
   "AGGH": {
     "tipo": "",
@@ -536,7 +536,7 @@
     "entry_price": 4.8955,
     "entry_date": "23/12/2026",
     "entry_time": "14:55",
-    "stop_price": 4.9334,
+    "stop_price": 4.9296,
     "target_price": null
   },
   "AI4UJ": {
@@ -545,26 +545,26 @@
     "entry_price": 11841.6504,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 13177.0678,
-    "target_price": 14358.6856
+    "stop_price": 13289.5882,
+    "target_price": 14133.6448
   },
   "AIAA": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 4.6645,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 5.5961,
-    "target_price": 6.2498
+    "stop_price": 5.6223,
+    "target_price": 6.2814
   },
   "AIAI": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 27.855,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 32.5998,
-    "target_price": 34.9704
+    "stop_price": 32.7187,
+    "target_price": 35.9626
   },
   "AICU": {
     "tipo": "WATCH",
@@ -572,8 +572,8 @@
     "entry_price": 9.5565,
     "entry_date": "23/10/2026",
     "entry_time": "14:39",
-    "stop_price": 9.9238,
-    "target_price": 10.1509
+    "stop_price": 9.9607,
+    "target_price": 10.1431
   },
   "AIGA": {
     "tipo": "WATCH",
@@ -581,8 +581,8 @@
     "entry_price": 5.49,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 5.8002,
-    "target_price": 5.8296
+    "stop_price": 5.8011,
+    "target_price": 6.0048
   },
   "AIGC": {
     "tipo": "NONE",
@@ -590,7 +590,7 @@
     "entry_price": 13.732,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 14.49,
+    "stop_price": 14.4616,
     "target_price": null
   },
   "AIGE": {
@@ -599,16 +599,16 @@
     "entry_price": 4.304,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 5.1342,
+    "stop_price": 5.1336,
     "target_price": null
   },
   "AIGG": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "ATTENZIONE",
     "entry_price": 3.0825,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 3.2011,
+    "stop_price": 3.1946,
     "target_price": null
   },
   "AIGI": {
@@ -617,7 +617,7 @@
     "entry_price": 16.806,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 16.2579,
+    "stop_price": 16.2468,
     "target_price": null
   },
   "AIGL": {
@@ -635,7 +635,7 @@
     "entry_price": 28.635,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 35.8742,
+    "stop_price": 35.738,
     "target_price": null
   },
   "AIGP": {
@@ -644,7 +644,7 @@
     "entry_price": 46.965,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 38.3081,
+    "stop_price": 38.2257,
     "target_price": null
   },
   "AIGS": {
@@ -653,17 +653,17 @@
     "entry_price": 5.242,
     "entry_date": "23/04/2026",
     "entry_time": "11:10",
-    "stop_price": 6.5344,
-    "target_price": 7.3552
+    "stop_price": 6.57,
+    "target_price": 7.284
   },
   "AINF": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 7.681,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 8.9241,
-    "target_price": 10.2018
+    "stop_price": 8.975,
+    "target_price": 10.385
   },
   "AIQE": {
     "tipo": "BUY2",
@@ -671,17 +671,17 @@
     "entry_price": 21.145,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 23.5417,
-    "target_price": 27.5866
+    "stop_price": 23.7171,
+    "target_price": 27.8808
   },
   "ALAT": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 21.86,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 19.799,
-    "target_price": 20.477
+    "stop_price": 19.8172,
+    "target_price": 20.9956
   },
   "ALUM": {
     "tipo": "NONE",
@@ -689,7 +689,7 @@
     "entry_price": 3.956,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 3.5985,
+    "stop_price": 3.5937,
     "target_price": null
   },
   "ANAU": {
@@ -698,16 +698,16 @@
     "entry_price": 20.205,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 21.8197,
-    "target_price": 24.1756
+    "stop_price": 21.8669,
+    "target_price": 24.3962
   },
   "AQWA": {
     "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "uscita": "STOP",
     "entry_price": 27.52,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 29.5974,
+    "stop_price": 29.528,
     "target_price": null
   },
   "ARMI": {
@@ -716,8 +716,8 @@
     "entry_price": 10.192,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 10.4967,
-    "target_price": 12.1686
+    "stop_price": 10.6428,
+    "target_price": 12.2004
   },
   "ARMR": {
     "tipo": "BUY2",
@@ -725,8 +725,8 @@
     "entry_price": 25.52,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 26.4569,
-    "target_price": 30.5312
+    "stop_price": 26.7222,
+    "target_price": 30.4206
   },
   "ASRD": {
     "tipo": "",
@@ -734,7 +734,7 @@
     "entry_price": 9.388,
     "entry_date": "09/10/2026",
     "entry_time": "14:23",
-    "stop_price": 9.677,
+    "stop_price": 9.6698,
     "target_price": null
   },
   "AT1": {
@@ -743,8 +743,8 @@
     "entry_price": 28.28,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 27.9884,
-    "target_price": 28.8632
+    "stop_price": 28.0403,
+    "target_price": 28.6694
   },
   "AUCO": {
     "tipo": "NONE",
@@ -752,7 +752,7 @@
     "entry_price": 100.75,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 94.6881,
+    "stop_price": 94.4138,
     "target_price": null
   },
   "AUHEUA": {
@@ -765,22 +765,22 @@
     "target_price": null
   },
   "BATT": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "BUY2",
+    "uscita": "",
     "entry_price": 33.3,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 21.8587,
-    "target_price": null
+    "stop_price": 20.9335,
+    "target_price": 23.818
   },
   "BBTR": {
     "tipo": "WATCH",
-    "uscita": "",
+    "uscita": "ATTENZIONE",
     "entry_price": 95.6,
     "entry_date": "11/11/2026",
     "entry_time": "15:16",
-    "stop_price": 99.4819,
-    "target_price": 99.6562
+    "stop_price": 100.35,
+    "target_price": null
   },
   "BCHN": {
     "tipo": "NONE",
@@ -788,7 +788,7 @@
     "entry_price": 147.8,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 133.9447,
+    "stop_price": 133.6002,
     "target_price": null
   },
   "BENE": {
@@ -815,8 +815,8 @@
     "entry_price": 11.824,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 14.338,
-    "target_price": 14.428
+    "stop_price": 14.368,
+    "target_price": 14.38
   },
   "BKCH": {
     "tipo": "NONE",
@@ -824,7 +824,7 @@
     "entry_price": 14.562,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 8.4089,
+    "stop_price": 8.3593,
     "target_price": null
   },
   "BLTH": {
@@ -833,17 +833,17 @@
     "entry_price": 14.926,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 10.6758,
+    "stop_price": 10.6682,
     "target_price": null
   },
   "BNK": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 63.55,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 67.3326,
-    "target_price": null
+    "stop_price": 67.3332,
+    "target_price": 67.3836
   },
   "BNKE": {
     "tipo": "NONE",
@@ -851,7 +851,7 @@
     "entry_price": 336.3,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 4.7853,
+    "stop_price": 4.6868,
     "target_price": null
   },
   "BOTZ": {
@@ -860,8 +860,8 @@
     "entry_price": 21.665,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 18.6693,
-    "target_price": 20.7954
+    "stop_price": 18.7508,
+    "target_price": 21.2384
   },
   "BRENT": {
     "tipo": "NONE",
@@ -869,7 +869,7 @@
     "entry_price": 24.015,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 29.616,
+    "stop_price": 29.5773,
     "target_price": null
   },
   "BRES": {
@@ -878,17 +878,17 @@
     "entry_price": 138.64,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 122.0215,
+    "stop_price": 121.8702,
     "target_price": null
   },
   "BRIJ": {
-    "tipo": "BUY2",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 20.695,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 20.3665,
-    "target_price": 22.282
+    "stop_price": 20.4652,
+    "target_price": 21.8896
   },
   "BRND": {
     "tipo": "NONE",
@@ -905,7 +905,7 @@
     "entry_price": 70.91,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 89.2141,
+    "stop_price": 89.2066,
     "target_price": null
   },
   "BTC": {
@@ -914,17 +914,17 @@
     "entry_price": 15.998,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 9.4526,
+    "stop_price": 9.3817,
     "target_price": null
   },
   "BTECH": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 99.74,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 154.8251,
-    "target_price": 177.8198
+    "stop_price": 155.4338,
+    "target_price": 175.8224
   },
   "BTP10": {
     "tipo": "",
@@ -932,7 +932,7 @@
     "entry_price": 149.09,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 153.284,
+    "stop_price": 153.0326,
     "target_price": null
   },
   "BUG": {
@@ -941,8 +941,8 @@
     "entry_price": 10.35,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 22.5971,
-    "target_price": 30.8258
+    "stop_price": 23.1477,
+    "target_price": 31.2546
   },
   "C40": {
     "tipo": "WATCH",
@@ -950,17 +950,17 @@
     "entry_price": 144.66,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 144.6015,
-    "target_price": 156.297
+    "stop_price": 144.8974,
+    "target_price": 155.0452
   },
   "CARB": {
-    "tipo": "BUY2",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 23.875,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 26.7248,
-    "target_price": 28.9604
+    "stop_price": 26.7474,
+    "target_price": 26.8602
   },
   "CAUT": {
     "tipo": "WATCH",
@@ -968,8 +968,8 @@
     "entry_price": 28.975,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 18.9822,
-    "target_price": 19.2636
+    "stop_price": 18.9828,
+    "target_price": 19.0044
   },
   "CBSUSA": {
     "tipo": "WATCH",
@@ -977,17 +977,17 @@
     "entry_price": 19.418,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 19.3909,
-    "target_price": 19.4722
+    "stop_price": 19.3963,
+    "target_price": 19.4614
   },
   "CHIP": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 96.88,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 92.7943,
-    "target_price": null
+    "stop_price": 92.8006,
+    "target_price": 93.1888
   },
   "CHM": {
     "tipo": "NONE",
@@ -1004,8 +1004,8 @@
     "entry_price": 36.005,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 63.2064,
-    "target_price": 81.7572
+    "stop_price": 64.6084,
+    "target_price": 82.3132
   },
   "CIT": {
     "tipo": "NONE",
@@ -1013,7 +1013,7 @@
     "entry_price": 6.83,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 5.3754,
+    "stop_price": 5.3647,
     "target_price": null
   },
   "CLIP": {
@@ -1022,17 +1022,17 @@
     "entry_price": 15.846,
     "entry_date": "12/12/2026",
     "entry_time": "00:32",
-    "stop_price": 15.9602,
-    "target_price": 16.2296
+    "stop_price": 15.9794,
+    "target_price": 16.2272
   },
   "CLOU": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 8.919,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 11.9361,
-    "target_price": 13.5198
+    "stop_price": 12.0315,
+    "target_price": 13.845
   },
   "CN1": {
     "tipo": "WATCH",
@@ -1040,8 +1040,8 @@
     "entry_price": 689.5,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 730.2046,
-    "target_price": 781.4908
+    "stop_price": 731.411,
+    "target_price": 779.978
   },
   "CO2": {
     "tipo": "BUY2",
@@ -1053,13 +1053,13 @@
     "target_price": 88.74
   },
   "COFF": {
-    "tipo": "BUY2",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 49.27,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 58.6849,
-    "target_price": 68.3902
+    "stop_price": 58.7809,
+    "target_price": 65.5582
   },
   "COMO": {
     "tipo": "NONE",
@@ -1067,16 +1067,16 @@
     "entry_price": 36.265,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 35.8045,
+    "stop_price": 35.7192,
     "target_price": null
   },
   "COPA": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "USCITA",
     "entry_price": 45.395,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 43.7944,
+    "stop_price": 43.6821,
     "target_price": null
   },
   "COPM": {
@@ -1085,7 +1085,7 @@
     "entry_price": 9.21,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 8.3897,
+    "stop_price": 8.3804,
     "target_price": null
   },
   "COPX": {
@@ -1094,7 +1094,7 @@
     "entry_price": 55.36,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 46.4419,
+    "stop_price": 46.3425,
     "target_price": null
   },
   "CORN": {
@@ -1103,7 +1103,7 @@
     "entry_price": 16.404,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 15.9708,
+    "stop_price": 15.9257,
     "target_price": null
   },
   "CROP": {
@@ -1112,7 +1112,7 @@
     "entry_price": 8.72,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 8.5878,
+    "stop_price": 8.5841,
     "target_price": null
   },
   "CRUD": {
@@ -1121,17 +1121,17 @@
     "entry_price": 12.324,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 15.2982,
+    "stop_price": 15.2963,
     "target_price": null
   },
   "CSSPX": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 663.05,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 728.7843,
-    "target_price": 791.4114
+    "stop_price": 730.6204,
+    "target_price": 788.7592
   },
   "CTEK": {
     "tipo": "BUY1",
@@ -1148,8 +1148,8 @@
     "entry_price": 17.246,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 25.0602,
-    "target_price": 27.3996
+    "stop_price": 25.1488,
+    "target_price": 27.9274
   },
   "CYBR": {
     "tipo": "BUY3",
@@ -1157,16 +1157,16 @@
     "entry_price": 6.654,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 12.9813,
-    "target_price": 17.7054
+    "stop_price": 13.2834,
+    "target_price": 17.5332
   },
   "DAPP": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "USCITA",
     "entry_price": 11.614,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 7.744,
+    "stop_price": 7.7371,
     "target_price": null
   },
   "DEFS": {
@@ -1175,8 +1175,8 @@
     "entry_price": 5.934,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 5.9742,
-    "target_price": 6.9786
+    "stop_price": 6.0867,
+    "target_price": 6.9756
   },
   "DFNS": {
     "tipo": "BUY2",
@@ -1184,17 +1184,17 @@
     "entry_price": 55.41,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 54.7434,
-    "target_price": 63.9432
+    "stop_price": 55.4425,
+    "target_price": 64.135
   },
   "DJE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 428.0,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 468.7423,
-    "target_price": 495.4654
+    "stop_price": 469.1582,
+    "target_price": 497.7836
   },
   "DMAT": {
     "tipo": "WATCH",
@@ -1202,17 +1202,17 @@
     "entry_price": 22.7,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 16.9593,
-    "target_price": 18.2694
+    "stop_price": 17.0258,
+    "target_price": 18.6344
   },
   "DOCT": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 12.014,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 16.9452,
-    "target_price": 18.9936
+    "stop_price": 17.0335,
+    "target_price": 18.673
   },
   "DRVE": {
     "tipo": "NONE",
@@ -1220,35 +1220,35 @@
     "entry_price": 16.372,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 13.11,
+    "stop_price": 13.0977,
     "target_price": null
   },
   "DXJF": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 50.78,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 55.5335,
-    "target_price": null
+    "stop_price": 54.6541,
+    "target_price": 58.2718
   },
   "EBIZ": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 11.392,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 12.2975,
-    "target_price": 13.019
+    "stop_price": 12.354,
+    "target_price": 12.864
   },
   "EBUY": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 17.806,
     "entry_date": "29/04/2026",
     "entry_time": "17:56",
-    "stop_price": 20.6724,
-    "target_price": 23.7402
+    "stop_price": 20.7875,
+    "target_price": 23.66
   },
   "ECAR": {
     "tipo": "BUY2",
@@ -1256,8 +1256,8 @@
     "entry_price": 10.12,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 10.1204,
-    "target_price": 10.3652
+    "stop_price": 10.1338,
+    "target_price": 10.6864
   },
   "ECO": {
     "tipo": "WATCH",
@@ -1265,17 +1265,17 @@
     "entry_price": 11.442,
     "entry_date": "02/10/2026",
     "entry_time": "13:53",
-    "stop_price": 12.022,
-    "target_price": 12.088
+    "stop_price": 12.0312,
+    "target_price": 12.0816
   },
   "ECOM": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 15.658,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 18.5517,
-    "target_price": 19.8306
+    "stop_price": 18.5808,
+    "target_price": 19.7604
   },
   "ECR1": {
     "tipo": "WATCH",
@@ -1283,8 +1283,8 @@
     "entry_price": 55.28,
     "entry_date": "15/09/2026",
     "entry_time": "18:02",
-    "stop_price": 55.6734,
-    "target_price": 55.8432
+    "stop_price": 55.6865,
+    "target_price": 55.847
   },
   "EDOC": {
     "tipo": "BUY3",
@@ -1296,22 +1296,22 @@
     "target_price": 9.5622
   },
   "EEA": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 9.149,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 8.4307,
-    "target_price": 8.9836
+    "stop_price": 8.4772,
+    "target_price": 9.0556
   },
   "EEIA": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 26.99,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 28.9706,
-    "target_price": 31.6838
+    "stop_price": 29.0601,
+    "target_price": 31.7898
   },
   "EENG": {
     "tipo": "BUY3",
@@ -1319,8 +1319,8 @@
     "entry_price": 100.33,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 107.1879,
-    "target_price": 117.7242
+    "stop_price": 107.9483,
+    "target_price": 116.7134
   },
   "EGOV": {
     "tipo": "",
@@ -1328,7 +1328,7 @@
     "entry_price": 48.425,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 49.4458,
+    "stop_price": 49.3857,
     "target_price": null
   },
   "EIMI": {
@@ -1337,17 +1337,17 @@
     "entry_price": 45.045,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 44.527,
+    "stop_price": 44.5261,
     "target_price": null
   },
   "ELCR": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 24.4,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 22.043,
-    "target_price": 23.264
+    "stop_price": 22.0652,
+    "target_price": 23.5496
   },
   "EMI": {
     "tipo": "WATCH",
@@ -1355,17 +1355,17 @@
     "entry_price": 166.74,
     "entry_date": "26/11/2026",
     "entry_time": "17:44",
-    "stop_price": 169.5011,
+    "stop_price": 169.4116,
     "target_price": null
   },
   "EMOVE": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 155.0,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 109.5972,
-    "target_price": null
+    "stop_price": 109.771,
+    "target_price": 114.298
   },
   "EMQQ": {
     "tipo": "WATCH",
@@ -1373,8 +1373,8 @@
     "entry_price": 8.69,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 8.1807,
-    "target_price": 8.8176
+    "stop_price": 8.193,
+    "target_price": 8.652
   },
   "ENCO": {
     "tipo": "WATCH",
@@ -1382,17 +1382,17 @@
     "entry_price": 15.826,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 16.8126,
-    "target_price": 16.8828
+    "stop_price": 16.8134,
+    "target_price": 16.9112
   },
   "ENRG": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 106.18,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 110.5106,
-    "target_price": 123.9788
+    "stop_price": 111.0524,
+    "target_price": 127.6352
   },
   "EPRA": {
     "tipo": "BUY3",
@@ -1400,8 +1400,8 @@
     "entry_price": 69.53,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 73.8583,
-    "target_price": 83.1634
+    "stop_price": 74.1861,
+    "target_price": 81.9078
   },
   "EPRE": {
     "tipo": "BUY2",
@@ -1409,8 +1409,8 @@
     "entry_price": 332.35,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 332.9989,
-    "target_price": 364.6522
+    "stop_price": 334.2121,
+    "target_price": 359.5258
   },
   "EROX": {
     "tipo": "WATCH",
@@ -1418,8 +1418,8 @@
     "entry_price": 392.8,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 413.4638,
-    "target_price": 445.9724
+    "stop_price": 414.2106,
+    "target_price": 440.7288
   },
   "ESGO": {
     "tipo": "NONE",
@@ -1427,7 +1427,7 @@
     "entry_price": 17.266,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 16.0679,
+    "stop_price": 16.0484,
     "target_price": null
   },
   "ESPO": {
@@ -1436,8 +1436,8 @@
     "entry_price": 51.0,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 60.2031,
-    "target_price": 67.9338
+    "stop_price": 60.3415,
+    "target_price": 68.257
   },
   "ESPY": {
     "tipo": "BUY3",
@@ -1445,35 +1445,35 @@
     "entry_price": 17.26,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 25.4623,
-    "target_price": 33.5104
+    "stop_price": 26.0481,
+    "target_price": 34.3338
   },
   "EST": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 43.005,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 46.6444,
-    "target_price": 47.3962
+    "stop_price": 46.6988,
+    "target_price": 48.9824
   },
   "EUC": {
-    "tipo": "WATCH",
-    "uscita": "",
+    "tipo": "",
+    "uscita": "STOP",
     "entry_price": 9.509,
     "entry_date": "28/10/2026",
     "entry_time": "19:24",
-    "stop_price": 9.6391,
-    "target_price": 9.6478
+    "stop_price": 9.672,
+    "target_price": null
   },
   "EXS1": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 201.65,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 212.3939,
-    "target_price": 228.9122
+    "stop_price": 212.8578,
+    "target_price": 228.2844
   },
   "EXXY": {
     "tipo": "NONE",
@@ -1481,7 +1481,7 @@
     "entry_price": 33.67,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 35.33,
+    "stop_price": 35.2616,
     "target_price": null
   },
   "FINX": {
@@ -1490,7 +1490,7 @@
     "entry_price": 7.047,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 6.5455,
+    "stop_price": 6.5433,
     "target_price": null
   },
   "FLXI": {
@@ -1499,17 +1499,17 @@
     "entry_price": 35.755,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 41.4102,
+    "stop_price": 41.3683,
     "target_price": null
   },
   "FMI": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 120.34,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 123.6301,
-    "target_price": 134.6998
+    "stop_price": 124.1397,
+    "target_price": 135.0006
   },
   "FOO": {
     "tipo": "NONE",
@@ -1521,13 +1521,13 @@
     "target_price": null
   },
   "FOOD": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 3.2715,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 3.3655,
-    "target_price": 3.631
+    "stop_price": 3.3754,
+    "target_price": 3.6502
   },
   "FUSU": {
     "tipo": "WATCH",
@@ -1535,8 +1535,8 @@
     "entry_price": 11.662,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 11.5891,
-    "target_price": 12.1918
+    "stop_price": 11.593,
+    "target_price": 12.25
   },
   "GAGG": {
     "tipo": "WATCH",
@@ -1544,7 +1544,7 @@
     "entry_price": 48.82,
     "entry_date": "01/10/2026",
     "entry_time": "16:52",
-    "stop_price": 51.8671,
+    "stop_price": 51.8597,
     "target_price": null
   },
   "GAS": {
@@ -1553,7 +1553,7 @@
     "entry_price": 4.005,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 4.5805,
+    "stop_price": 4.567,
     "target_price": null
   },
   "GCLE": {
@@ -1571,7 +1571,7 @@
     "entry_price": 90.92,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 83.5674,
+    "stop_price": 83.4009,
     "target_price": null
   },
   "GDXJ": {
@@ -1580,7 +1580,7 @@
     "entry_price": 96.54,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 82.1738,
+    "stop_price": 81.9729,
     "target_price": null
   },
   "GLUX": {
@@ -1589,17 +1589,17 @@
     "entry_price": 200.48,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 210.1988,
+    "stop_price": 209.8382,
     "target_price": null
   },
   "GNOM": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 7.056,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 10.4135,
-    "target_price": null
+    "stop_price": 10.415,
+    "target_price": 10.52
   },
   "GOAI": {
     "tipo": "BUY2",
@@ -1607,8 +1607,8 @@
     "entry_price": 120.62,
     "entry_date": "01/05/2026",
     "entry_time": "11:06",
-    "stop_price": 137.8073,
-    "target_price": 160.9454
+    "stop_price": 138.3272,
+    "target_price": 161.9456
   },
   "GOVA": {
     "tipo": "",
@@ -1616,7 +1616,7 @@
     "entry_price": 25.325,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 25.9754,
+    "stop_price": 25.9496,
     "target_price": null
   },
   "GRC": {
@@ -1625,7 +1625,7 @@
     "entry_price": 2.53,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 2.938,
+    "stop_price": 2.929,
     "target_price": null
   },
   "GSCE": {
@@ -1634,8 +1634,8 @@
     "entry_price": 20.55,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 20.0815,
-    "target_price": 20.662
+    "stop_price": 20.0936,
+    "target_price": 20.6378
   },
   "GSM": {
     "tipo": "NONE",
@@ -1643,26 +1643,26 @@
     "entry_price": 14.322,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 12.3587,
+    "stop_price": 12.3245,
     "target_price": null
   },
   "HDRO": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "ATTENZIONE",
     "entry_price": 8.544,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 7.125,
+    "stop_price": 7.1068,
     "target_price": null
   },
   "HEAL": {
-    "tipo": "WATCH",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 7.46,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 10.2504,
-    "target_price": 11.6172
+    "stop_price": 10.2744,
+    "target_price": 11.5572
   },
   "HERU": {
     "tipo": "WATCH",
@@ -1670,8 +1670,8 @@
     "entry_price": 10.902,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 12.6452,
-    "target_price": 13.7876
+    "stop_price": 12.677,
+    "target_price": 13.964
   },
   "HLT": {
     "tipo": "WATCH",
@@ -1679,25 +1679,25 @@
     "entry_price": 147.56,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 172.0839,
-    "target_price": 185.2722
+    "stop_price": 172.1348,
+    "target_price": 178.9904
   },
   "HTWO": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 7.398,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 5.984,
-    "target_price": 6.176
+    "stop_price": 5.9918,
+    "target_price": 6.3524
   },
   "HYGN": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "ATTENZIONE",
     "entry_price": 11.76,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 7.7749,
+    "stop_price": 7.7615,
     "target_price": null
   },
   "HYLD": {
@@ -1706,17 +1706,17 @@
     "entry_price": 76.82,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 78.3112,
+    "stop_price": 78.286,
     "target_price": null
   },
   "IAPD": {
-    "tipo": "NONE",
-    "uscita": "STOP",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 27.045,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 27.9932,
-    "target_price": null
+    "stop_price": 27.9328,
+    "target_price": 28.4194
   },
   "IBZL": {
     "tipo": "NONE",
@@ -1724,7 +1724,7 @@
     "entry_price": 27.37,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 23.7832,
+    "stop_price": 23.6554,
     "target_price": null
   },
   "ICBR": {
@@ -1733,8 +1733,8 @@
     "entry_price": 4.7275,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 8.5512,
-    "target_price": 10.8006
+    "stop_price": 8.7577,
+    "target_price": 10.8856
   },
   "IEAA": {
     "tipo": "WATCH",
@@ -1742,7 +1742,7 @@
     "entry_price": 5.31,
     "entry_date": "27/10/2026",
     "entry_time": "13:15",
-    "stop_price": 5.4,
+    "stop_price": 5.3995,
     "target_price": null
   },
   "IEGS": {
@@ -1751,7 +1751,7 @@
     "entry_price": 4.9885,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 5.0924,
+    "stop_price": 5.0861,
     "target_price": null
   },
   "IEMB": {
@@ -1760,7 +1760,7 @@
     "entry_price": 79.07,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 81.49,
+    "stop_price": 81.474,
     "target_price": null
   },
   "IEMO": {
@@ -1769,26 +1769,26 @@
     "entry_price": 15.478,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 15.3407,
-    "target_price": 15.9026
+    "stop_price": 15.3558,
+    "target_price": 15.9024
   },
   "IMIB": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 30.265,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 30.5872,
-    "target_price": 32.4856
+    "stop_price": 30.6635,
+    "target_price": 32.618
   },
   "INDG": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 147.48,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 148.9449,
-    "target_price": 163.9902
+    "stop_price": 149.4682,
+    "target_price": 162.2836
   },
   "INDI": {
     "tipo": "NONE",
@@ -1796,7 +1796,7 @@
     "entry_price": 25.49,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 29.6525,
+    "stop_price": 29.6188,
     "target_price": null
   },
   "INF1A": {
@@ -1805,8 +1805,8 @@
     "entry_price": 8.682,
     "entry_date": "26/11/2026",
     "entry_time": "17:44",
-    "stop_price": 8.751,
-    "target_price": 8.775
+    "stop_price": 8.7518,
+    "target_price": 8.7974
   },
   "INQQ": {
     "tipo": "NONE",
@@ -1818,30 +1818,30 @@
     "target_price": null
   },
   "INS": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 89.85,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 103.3546,
-    "target_price": 117.2308
+    "stop_price": 103.6719,
+    "target_price": 116.8962
   },
   "ISAC": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 99.27,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 107.1611,
-    "target_price": 115.4978
+    "stop_price": 107.4148,
+    "target_price": 115.6504
   },
   "ISAG": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "ATTENZIONE",
     "entry_price": 50.06,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 49.3048,
+    "stop_price": 49.2405,
     "target_price": null
   },
   "ISPY": {
@@ -1850,8 +1850,8 @@
     "entry_price": 28.07,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 52.3368,
-    "target_price": 67.4964
+    "stop_price": 53.7819,
+    "target_price": 67.7562
   },
   "ITBL": {
     "tipo": "NONE",
@@ -1868,44 +1868,44 @@
     "entry_price": 5.445,
     "entry_date": "29/10/2026",
     "entry_time": "14:23",
-    "stop_price": 5.4404,
-    "target_price": 5.4662
+    "stop_price": 5.4414,
+    "target_price": 5.4852
   },
   "IUSE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 148.47,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 149.7378,
-    "target_price": 154.3644
+    "stop_price": 149.8157,
+    "target_price": 154.4786
   },
   "IWDE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 112.26,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 114.8977,
-    "target_price": 118.5046
+    "stop_price": 114.9672,
+    "target_price": 118.5456
   },
   "IWMO": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 92.57,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 92.3075,
-    "target_price": 99.695
+    "stop_price": 92.6206,
+    "target_price": 100.0288
   },
   "IWVL": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 54.66,
     "entry_date": "07/04/2026",
     "entry_time": "18:36",
-    "stop_price": 68.7679,
-    "target_price": 74.2642
+    "stop_price": 68.9454,
+    "target_price": 73.7892
   },
   "JEDI": {
     "tipo": "WATCH",
@@ -1913,17 +1913,17 @@
     "entry_price": 85.46,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 63.7015,
-    "target_price": 68.947
+    "stop_price": 63.9812,
+    "target_price": 73.9976
   },
   "JRGE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 53.28,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 54.544,
-    "target_price": 56.212
+    "stop_price": 54.5824,
+    "target_price": 56.5252
   },
   "JU13": {
     "tipo": "WATCH",
@@ -1931,8 +1931,8 @@
     "entry_price": 109.915,
     "entry_date": "12/12/2026",
     "entry_time": "00:32",
-    "stop_price": 110.6547,
-    "target_price": 112.3206
+    "stop_price": 110.7997,
+    "target_price": 112.0306
   },
   "KARS": {
     "tipo": "WATCH",
@@ -1944,31 +1944,31 @@
     "target_price": 20.8912
   },
   "KOR": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 158.61,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 148.4381,
-    "target_price": null
+    "stop_price": 148.5235,
+    "target_price": 152.563
   },
   "KRBN": {
-    "tipo": "NONE",
-    "uscita": "STOP",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 25.3,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 27.0108,
-    "target_price": null
+    "stop_price": 26.6019,
+    "target_price": 28.2762
   },
   "KWBE": {
-    "tipo": "WATCH",
-    "uscita": "",
+    "tipo": "NONE",
+    "uscita": "USCITA",
     "entry_price": 13.09,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 10.9106,
-    "target_price": 10.9928
+    "stop_price": 10.9045,
+    "target_price": null
   },
   "LABL": {
     "tipo": "BUY3",
@@ -1976,8 +1976,8 @@
     "entry_price": 14.922,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 16.1689,
-    "target_price": 17.8702
+    "stop_price": 16.2368,
+    "target_price": 18.0884
   },
   "LAFRI": {
     "tipo": "NONE",
@@ -1985,17 +1985,17 @@
     "entry_price": 14.858,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 13.7899,
+    "stop_price": 13.7823,
     "target_price": null
   },
   "LCCN": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY2",
+    "uscita": "",
     "entry_price": 18.866,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 17.0972,
-    "target_price": null
+    "stop_price": 17.0978,
+    "target_price": 17.1104
   },
   "LEAD": {
     "tipo": "NONE",
@@ -2007,13 +2007,13 @@
     "target_price": null
   },
   "LITM": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 7.895,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 5.0618,
-    "target_price": 5.3294
+    "stop_price": 5.0777,
+    "target_price": 5.6546
   },
   "LOCK": {
     "tipo": "BUY3",
@@ -2021,35 +2021,35 @@
     "entry_price": 9.274,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 12.7257,
-    "target_price": 15.7266
+    "stop_price": 12.9594,
+    "target_price": 15.7632
   },
   "LTAM": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 19.3,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 17.2226,
-    "target_price": null
+    "stop_price": 17.0284,
+    "target_price": 17.7532
   },
   "MACV": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 5.286,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 5.3277,
-    "target_price": 5.4036
+    "stop_price": 5.3294,
+    "target_price": 5.3942
   },
   "MAGR": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 7.967,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 8.331,
-    "target_price": 8.649
+    "stop_price": 8.3377,
+    "target_price": 8.6776
   },
   "MATW": {
     "tipo": "NONE",
@@ -2057,7 +2057,7 @@
     "entry_price": 15.166,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 15.6563,
+    "stop_price": 15.627,
     "target_price": null
   },
   "MCHT": {
@@ -2066,7 +2066,7 @@
     "entry_price": 27.885,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 21.9807,
+    "stop_price": 21.958,
     "target_price": null
   },
   "METAA": {
@@ -2075,35 +2075,35 @@
     "entry_price": 152.36,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 158.5118,
-    "target_price": 168.8264
+    "stop_price": 158.9792,
+    "target_price": 173.2616
   },
   "METE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 44.23,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 41.3746,
-    "target_price": 42.8008
+    "stop_price": 41.4419,
+    "target_price": 44.6912
   },
   "MILL": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 15.122,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 17.6918,
-    "target_price": 19.5344
+    "stop_price": 17.7977,
+    "target_price": 19.5506
   },
   "MODR": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 6.599,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 6.7355,
-    "target_price": 6.809
+    "stop_price": 6.7376,
+    "target_price": 6.8168
   },
   "NATO": {
     "tipo": "BUY3",
@@ -2111,17 +2111,17 @@
     "entry_price": 16.652,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 20.2141,
-    "target_price": 23.6668
+    "stop_price": 20.5377,
+    "target_price": 23.8896
   },
   "NCLR": {
-    "tipo": "BUY1",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 56.12,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 34.6904,
-    "target_price": 35.2292
+    "stop_price": 34.6909,
+    "target_price": 34.7182
   },
   "NGAS": {
     "tipo": "NONE",
@@ -2129,7 +2129,7 @@
     "entry_price": 4.2795,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 4.5325,
+    "stop_price": 4.5253,
     "target_price": null
   },
   "NICK": {
@@ -2138,7 +2138,7 @@
     "entry_price": 14.19,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 12.6892,
+    "stop_price": 12.6,
     "target_price": null
   },
   "NTSG": {
@@ -2147,17 +2147,17 @@
     "entry_price": 27.04,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 28.8757,
-    "target_price": 31.6186
+    "stop_price": 28.9382,
+    "target_price": 32.0636
   },
   "NUCL": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 53.6,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 36.1322,
-    "target_price": 39.0956
+    "stop_price": 36.3209,
+    "target_price": 40.7432
   },
   "OCEAN": {
     "tipo": "WATCH",
@@ -2174,8 +2174,8 @@
     "entry_price": 29.505,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 26.7068,
-    "target_price": 29.4014
+    "stop_price": 26.7578,
+    "target_price": 29.8094
   },
   "OVER": {
     "tipo": "WATCH",
@@ -2183,8 +2183,8 @@
     "entry_price": 5.189,
     "entry_date": "25/11/2026",
     "entry_time": "17:59",
-    "stop_price": 5.2012,
-    "target_price": 5.2066
+    "stop_price": 5.2019,
+    "target_price": 5.2082
   },
   "PAVE": {
     "tipo": "NONE",
@@ -2192,7 +2192,7 @@
     "entry_price": 45.175,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 46.9512,
+    "stop_price": 46.9007,
     "target_price": null
   },
   "PHAG": {
@@ -2201,17 +2201,17 @@
     "entry_price": 60.0,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 37.855,
+    "stop_price": 37.7734,
     "target_price": null
   },
   "PHPT": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 157.88,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 115.0961,
-    "target_price": 119.6678
+    "stop_price": 115.6025,
+    "target_price": 127.415
   },
   "QNTM": {
     "tipo": "WATCH",
@@ -2219,8 +2219,8 @@
     "entry_price": 23.435,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 21.8991,
-    "target_price": 24.5268
+    "stop_price": 22.0157,
+    "target_price": 26.0186
   },
   "QTOP": {
     "tipo": "BUY2",
@@ -2228,17 +2228,17 @@
     "entry_price": 5.67,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 5.8079,
-    "target_price": 6.6152
+    "stop_price": 5.8438,
+    "target_price": 6.6574
   },
   "RARE": {
-    "tipo": "BUY1",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 56.33,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 37.5242,
-    "target_price": 40.3166
+    "stop_price": 37.5375,
+    "target_price": 38.46
   },
   "RAYZ": {
     "tipo": "NONE",
@@ -2246,26 +2246,26 @@
     "entry_price": 10.612,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 7.2656,
+    "stop_price": 7.2569,
     "target_price": null
   },
   "RBOT": {
     "tipo": "NONE",
-    "uscita": "STOP",
+    "uscita": "ATTENZIONE",
     "entry_price": 16.25,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 17.6306,
+    "stop_price": 17.6114,
     "target_price": null
   },
   "REMX": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 17.086,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 8.5652,
-    "target_price": 9.4856
+    "stop_price": 8.6026,
+    "target_price": 9.8428
   },
   "RENW": {
     "tipo": "BUY2",
@@ -2273,17 +2273,17 @@
     "entry_price": 15.68,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 13.1702,
-    "target_price": 13.4216
+    "stop_price": 13.1885,
+    "target_price": 13.697
   },
   "REUSE": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 21.485,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 23.4681,
-    "target_price": 25.4688
+    "stop_price": 23.5057,
+    "target_price": 25.2136
   },
   "ROBO": {
     "tipo": "BUY2",
@@ -2291,17 +2291,17 @@
     "entry_price": 28.205,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 26.3199,
-    "target_price": 28.7952
+    "stop_price": 26.4367,
+    "target_price": 29.2966
   },
   "ROE": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 9.87,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 10.6325,
-    "target_price": 11.363
+    "stop_price": 10.7149,
+    "target_price": 11.5702
   },
   "SAUDI": {
     "tipo": "NONE",
@@ -2309,7 +2309,7 @@
     "entry_price": 21.02,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 21.5041,
+    "stop_price": 21.4556,
     "target_price": null
   },
   "SBIO": {
@@ -2318,17 +2318,17 @@
     "entry_price": 52.7,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 74.8374,
+    "stop_price": 74.7738,
     "target_price": null
   },
   "SCITY": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 76.39,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 80.2718,
-    "target_price": 90.6464
+    "stop_price": 80.6541,
+    "target_price": 90.9318
   },
   "SEMA": {
     "tipo": "NONE",
@@ -2336,7 +2336,7 @@
     "entry_price": 52.61,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 52.3413,
+    "stop_price": 52.3322,
     "target_price": null
   },
   "SEME": {
@@ -2345,7 +2345,7 @@
     "entry_price": 14.304,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 14.7915,
+    "stop_price": 14.7837,
     "target_price": null
   },
   "SILV": {
@@ -2354,26 +2354,26 @@
     "entry_price": 37.8,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 30.72,
+    "stop_price": 30.6525,
     "target_price": null
   },
   "SJPA": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "BUY2",
+    "uscita": "",
     "entry_price": 64.58,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 72.9963,
-    "target_price": null
+    "stop_price": 71.1353,
+    "target_price": 77.2094
   },
   "SMCX": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 374.8,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 396.9689,
-    "target_price": 433.9622
+    "stop_price": 399.0457,
+    "target_price": 434.9086
   },
   "SMEA": {
     "tipo": "WATCH",
@@ -2381,62 +2381,62 @@
     "entry_price": 100.26,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 105.5508,
-    "target_price": 113.5584
+    "stop_price": 105.7419,
+    "target_price": 112.4562
   },
   "SMH": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 76.32,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 79.9317,
-    "target_price": null
+    "stop_price": 79.9386,
+    "target_price": 80.2728
   },
   "SNSR": {
-    "tipo": "BUY3",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 14.604,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 17.3996,
-    "target_price": 19.6808
+    "stop_price": 17.5668,
+    "target_price": 19.3464
   },
   "SOLR": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY2",
+    "uscita": "",
     "entry_price": 26.55,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 19.1309,
-    "target_price": null
+    "stop_price": 19.1396,
+    "target_price": 19.3748
   },
   "SP1E": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 9.537,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 10.9231,
-    "target_price": 11.9398
+    "stop_price": 10.9593,
+    "target_price": 11.9814
   },
   "SP5A": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 15.218,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 16.7299,
-    "target_price": 18.1882
+    "stop_price": 16.772,
+    "target_price": 18.092
   },
   "SPXE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 17.516,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 17.6879,
-    "target_price": 18.2342
+    "stop_price": 17.6986,
+    "target_price": 18.3448
   },
   "SRIUC": {
     "tipo": "WATCH",
@@ -2444,7 +2444,7 @@
     "entry_price": 11.048,
     "entry_date": "16/11/2026",
     "entry_time": "19:58",
-    "stop_price": 11.1366,
+    "stop_price": 11.1339,
     "target_price": null
   },
   "SRSA": {
@@ -2453,7 +2453,7 @@
     "entry_price": 54.17,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 50.8078,
+    "stop_price": 50.803,
     "target_price": null
   },
   "STAW": {
@@ -2462,17 +2462,17 @@
     "entry_price": 10.47,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 12.4787,
-    "target_price": 12.9806
+    "stop_price": 12.4797,
+    "target_price": 12.8166
   },
   "DFSV": {
-    "tipo": "BUY2",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 10.562,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 10.6087,
-    "target_price": 12.4546
+    "stop_price": 10.726,
+    "target_price": 12.214
   },
   "STKX": {
     "tipo": "BUY1",
@@ -2489,8 +2489,8 @@
     "entry_price": 276.9,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 319.6638,
-    "target_price": 340.4724
+    "stop_price": 320.1615,
+    "target_price": 353.877
   },
   "STPX": {
     "tipo": "NONE",
@@ -2498,17 +2498,17 @@
     "entry_price": 371.6,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 381.1366,
+    "stop_price": 380.1624,
     "target_price": null
   },
   "STQX": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 435.15,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 434.1549,
-    "target_price": 481.0902
+    "stop_price": 436.0415,
+    "target_price": 477.467
   },
   "STRX": {
     "tipo": "NONE",
@@ -2516,7 +2516,7 @@
     "entry_price": 149.44,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 152.9703,
+    "stop_price": 152.9637,
     "target_price": null
   },
   "STSX": {
@@ -2525,7 +2525,7 @@
     "entry_price": 226.05,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 268.7255,
+    "stop_price": 268.2965,
     "target_price": null
   },
   "STTX": {
@@ -2543,8 +2543,8 @@
     "entry_price": 258.9,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 275.843,
-    "target_price": 297.164
+    "stop_price": 276.2734,
+    "target_price": 292.5532
   },
   "SUGA": {
     "tipo": "NONE",
@@ -2552,17 +2552,17 @@
     "entry_price": 8.338,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 10.7847,
+    "stop_price": 10.7748,
     "target_price": null
   },
   "SWDA": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 117.72,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 128.4425,
-    "target_price": 140.135
+    "stop_price": 128.7956,
+    "target_price": 139.6088
   },
   "SXLB": {
     "tipo": "NONE",
@@ -2570,7 +2570,7 @@
     "entry_price": 44.07,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 48.062,
+    "stop_price": 47.9192,
     "target_price": null
   },
   "SXLC": {
@@ -2579,44 +2579,44 @@
     "entry_price": 48.605,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 47.7871,
-    "target_price": 56.2258
+    "stop_price": 48.294,
+    "target_price": 54.912
   },
   "SXLF": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 52.13,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 61.2583,
-    "target_price": 65.6134
+    "stop_price": 61.2994,
+    "target_price": 65.2912
   },
   "SXLI": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 64.08,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 65.9386,
-    "target_price": 76.2628
+    "stop_price": 66.1845,
+    "target_price": 75.591
   },
   "SXLK": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 141.53,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 153.7335,
-    "target_price": 162.603
+    "stop_price": 153.98,
+    "target_price": 164.93
   },
   "SXLP": {
-    "tipo": "BUY1",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 39.435,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 46.0087,
-    "target_price": 48.8926
+    "stop_price": 46.0116,
+    "target_price": 47.7918
   },
   "SXLV": {
     "tipo": "WATCH",
@@ -2624,17 +2624,17 @@
     "entry_price": 38.275,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 51.7053,
-    "target_price": 56.3094
+    "stop_price": 51.7327,
+    "target_price": 55.7446
   },
   "SXLY": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 64.0,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 67.3028,
-    "target_price": 76.7144
+    "stop_price": 67.537,
+    "target_price": 77.326
   },
   "T10A": {
     "tipo": "WATCH",
@@ -2642,8 +2642,8 @@
     "entry_price": 9.211,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 9.1826,
-    "target_price": 9.2678
+    "stop_price": 9.1911,
+    "target_price": 9.2508
   },
   "TELE": {
     "tipo": "BUY3",
@@ -2651,8 +2651,8 @@
     "entry_price": 54.46,
     "entry_date": "29/04/2026",
     "entry_time": "17:56",
-    "stop_price": 53.8069,
-    "target_price": 58.7662
+    "stop_price": 54.2281,
+    "target_price": 57.2938
   },
   "TIP1A": {
     "tipo": "WATCH",
@@ -2660,8 +2660,8 @@
     "entry_price": 15.088,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 15.011,
-    "target_price": 15.242
+    "stop_price": 15.0288,
+    "target_price": 15.2484
   },
   "TLCO": {
     "tipo": "BUY3",
@@ -2669,17 +2669,17 @@
     "entry_price": 6.215,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 6.3595,
-    "target_price": 6.856
+    "stop_price": 6.4043,
+    "target_price": 6.7664
   },
   "TNO": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 103.78,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 111.4397,
-    "target_price": 118.2206
+    "stop_price": 111.7259,
+    "target_price": 118.3682
   },
   "TRVL": {
     "tipo": "NONE",
@@ -2687,8 +2687,8 @@
     "entry_price": 25.54,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 27.102,
-    "target_price": 27.216
+    "stop_price": 27.0605,
+    "target_price": null
   },
   "TUR": {
     "tipo": "BUY2",
@@ -2696,8 +2696,8 @@
     "entry_price": 53.53,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 46.138,
-    "target_price": 48.079
+    "stop_price": 46.4759,
+    "target_price": 53.8232
   },
   "U3O8": {
     "tipo": "NONE",
@@ -2705,16 +2705,16 @@
     "entry_price": 14.408,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 9.0971,
+    "stop_price": 9.0862,
     "target_price": null
   },
   "UCRP": {
     "tipo": "WATCH",
-    "uscita": "",
+    "uscita": "ATTENZIONE",
     "entry_price": 55.11,
     "entry_date": "04/11/2026",
     "entry_time": "17:44",
-    "stop_price": 57.69,
+    "stop_price": 58.0128,
     "target_price": null
   },
   "UGAS": {
@@ -2723,8 +2723,8 @@
     "entry_price": 75.64,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 81.5679,
-    "target_price": 82.7742
+    "stop_price": 81.5882,
+    "target_price": 84.4736
   },
   "UKE": {
     "tipo": "WATCH",
@@ -2732,8 +2732,8 @@
     "entry_price": 21.58,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 22.28,
-    "target_price": 23.57
+    "stop_price": 22.3255,
+    "target_price": 23.434
   },
   "UNIC": {
     "tipo": "WATCH",
@@ -2741,26 +2741,26 @@
     "entry_price": 16.844,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 14.8657,
-    "target_price": 15.1966
+    "stop_price": 14.874,
+    "target_price": 15.246
   },
   "URNJ": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 9.741,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 4.9857,
-    "target_price": 5.2146
+    "stop_price": 5.0006,
+    "target_price": 5.3948
   },
   "URNU": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 29.815,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 16.5076,
-    "target_price": null
+    "stop_price": 16.5393,
+    "target_price": 17.6214
   },
   "US1": {
     "tipo": "WATCH",
@@ -2768,8 +2768,8 @@
     "entry_price": 10.634,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 10.5335,
-    "target_price": 10.835
+    "stop_price": 10.5466,
+    "target_price": 10.8268
   },
   "US10C": {
     "tipo": "WATCH",
@@ -2777,7 +2777,7 @@
     "entry_price": 6.53,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 6.6512,
+    "stop_price": 6.6484,
     "target_price": null
   },
   "US7": {
@@ -2786,7 +2786,7 @@
     "entry_price": 254.49,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 256.7089,
+    "stop_price": 256.6413,
     "target_price": null
   },
   "USIG": {
@@ -2795,17 +2795,17 @@
     "entry_price": 85.36,
     "entry_date": "09/12/2026",
     "entry_time": "00:35",
-    "stop_price": 85.003,
+    "stop_price": 84.9366,
     "target_price": null
   },
   "USTEC": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 17.828,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 18.2284,
-    "target_price": null
+    "stop_price": 18.4979,
+    "target_price": 21.1142
   },
   "UTI": {
     "tipo": "NONE",
@@ -2813,7 +2813,7 @@
     "entry_price": 103.1,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 112.6099,
+    "stop_price": 112.5507,
     "target_price": null
   },
   "VAGF": {
@@ -2822,7 +2822,7 @@
     "entry_price": 23.475,
     "entry_date": "23/12/2026",
     "entry_time": "14:55",
-    "stop_price": 23.872,
+    "stop_price": 23.8449,
     "target_price": null
   },
   "VCDE": {
@@ -2831,8 +2831,8 @@
     "entry_price": 55.43,
     "entry_date": "28/12/2026",
     "entry_time": "17:52",
-    "stop_price": 55.4061,
-    "target_price": 55.4778
+    "stop_price": 55.4063,
+    "target_price": 55.4474
   },
   "VDCA": {
     "tipo": "WATCH",
@@ -2840,16 +2840,16 @@
     "entry_price": 55.5,
     "entry_date": "04/11/2026",
     "entry_time": "17:44",
-    "stop_price": 58.0496,
-    "target_price": 59.3108
+    "stop_price": 58.1497,
+    "target_price": 59.2306
   },
   "VDCE": {
     "tipo": "",
-    "uscita": "USCITA",
+    "uscita": "STOP",
     "entry_price": 54.49,
     "entry_date": "21/12/2026",
     "entry_time": "23:09",
-    "stop_price": 54.4855,
+    "stop_price": 54.7916,
     "target_price": null
   },
   "VDEA": {
@@ -2858,7 +2858,7 @@
     "entry_price": 54.94,
     "entry_date": "07/10/2026",
     "entry_time": "14:32",
-    "stop_price": 58.37,
+    "stop_price": 58.49,
     "target_price": null
   },
   "VDST": {
@@ -2867,26 +2867,26 @@
     "entry_price": 53.8,
     "entry_date": "06/11/2026",
     "entry_time": "15:05",
-    "stop_price": 55.9553,
-    "target_price": 57.4394
+    "stop_price": 56.0521,
+    "target_price": 57.3058
   },
   "VECA": {
     "tipo": "WATCH",
-    "uscita": "",
+    "uscita": "ATTENZIONE",
     "entry_price": 52.9,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 53.32,
-    "target_price": 53.95
+    "stop_price": 53.56,
+    "target_price": null
   },
   "VEGI": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 18.804,
     "entry_date": "27/04/2026",
     "entry_time": "11:44",
-    "stop_price": 19.8026,
-    "target_price": 20.7698
+    "stop_price": 19.8276,
+    "target_price": 20.7198
   },
   "VGEA": {
     "tipo": "",
@@ -2894,7 +2894,7 @@
     "entry_price": 23.45,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 23.9732,
+    "stop_price": 23.9259,
     "target_price": null
   },
   "VITA": {
@@ -2903,17 +2903,17 @@
     "entry_price": 5.642,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 5.6219,
+    "stop_price": 5.6168,
     "target_price": null
   },
   "VJPE": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 68.5,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 71.1154,
-    "target_price": null
+    "stop_price": 69.8166,
+    "target_price": 74.2668
   },
   "VNGA20": {
     "tipo": "WATCH",
@@ -2921,44 +2921,44 @@
     "entry_price": 25.83,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 25.8628,
-    "target_price": 25.8694
+    "stop_price": 25.8683,
+    "target_price": 26.2184
   },
   "VNGA40": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 30.3,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 30.9975,
-    "target_price": 31.935
+    "stop_price": 31.0241,
+    "target_price": 31.7918
   },
   "VNGA60": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 35.59,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 36.9898,
-    "target_price": 38.2954
+    "stop_price": 37.0428,
+    "target_price": 38.6844
   },
   "VNGA80": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 41.585,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 43.9831,
-    "target_price": 45.9238
+    "stop_price": 44.0589,
+    "target_price": 46.4322
   },
   "VOLT": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 49.6,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 35.3586,
-    "target_price": null
+    "stop_price": 35.3911,
+    "target_price": 36.4378
   },
   "VPN": {
     "tipo": "BUY2",
@@ -2966,8 +2966,8 @@
     "entry_price": 22.375,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 20.6496,
-    "target_price": 22.8108
+    "stop_price": 20.7892,
+    "target_price": 23.0266
   },
   "VSCF": {
     "tipo": "WATCH",
@@ -2975,7 +2975,7 @@
     "entry_price": 5.14,
     "entry_date": "05/10/2026",
     "entry_time": "19:03",
-    "stop_price": 5.2055,
+    "stop_price": 5.2051,
     "target_price": null
   },
   "VSGF": {
@@ -2984,17 +2984,17 @@
     "entry_price": 5.097,
     "entry_date": "06/10/2026",
     "entry_time": "14:13",
-    "stop_price": 5.1432,
-    "target_price": 5.1576
+    "stop_price": 5.1433,
+    "target_price": 5.1514
   },
   "VUCE": {
     "tipo": "WATCH",
-    "uscita": "",
+    "uscita": "ATTENZIONE",
     "entry_price": 54.02,
     "entry_date": "04/11/2026",
     "entry_time": "17:44",
-    "stop_price": 56.5,
-    "target_price": 57.19
+    "stop_price": 57.38,
+    "target_price": null
   },
   "VUKE": {
     "tipo": "WATCH",
@@ -3002,17 +3002,17 @@
     "entry_price": 52.66,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 55.566,
-    "target_price": 59.718
+    "stop_price": 55.6288,
+    "target_price": 58.9624
   },
   "VUSA": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 115.89,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 127.8516,
-    "target_price": 138.1668
+    "stop_price": 128.1452,
+    "target_price": 137.6696
   },
   "WATC": {
     "tipo": "NONE",
@@ -3020,7 +3020,7 @@
     "entry_price": 6.843,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 7.6682,
+    "stop_price": 7.66,
     "target_price": null
   },
   "WATT": {
@@ -3038,7 +3038,7 @@
     "entry_price": 49.605,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 34.5181,
+    "stop_price": 34.3751,
     "target_price": null
   },
   "WCBR": {
@@ -3047,8 +3047,8 @@
     "entry_price": 22.38,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 46.247,
-    "target_price": 63.236
+    "stop_price": 47.2845,
+    "target_price": 64.731
   },
   "WCLD": {
     "tipo": "NONE",
@@ -3056,7 +3056,7 @@
     "entry_price": 24.135,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 39.9471,
+    "stop_price": 39.9067,
     "target_price": null
   },
   "WDEF": {
@@ -3065,8 +3065,8 @@
     "entry_price": 32.57,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 33.0947,
-    "target_price": 38.6906
+    "stop_price": 33.4881,
+    "target_price": 38.0538
   },
   "WDNA": {
     "tipo": "WATCH",
@@ -3074,8 +3074,8 @@
     "entry_price": 17.194,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 23.208,
-    "target_price": 24.264
+    "stop_price": 23.2197,
+    "target_price": 24.3006
   },
   "WEAT": {
     "tipo": "NONE",
@@ -3083,7 +3083,7 @@
     "entry_price": 17.07,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 16.844,
+    "stop_price": 16.7624,
     "target_price": null
   },
   "WEB3": {
@@ -3105,13 +3105,13 @@
     "target_price": null
   },
   "WFIN": {
-    "tipo": "NONE",
-    "uscita": "STOP",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 80.18,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 91.6228,
-    "target_price": null
+    "stop_price": 90.8607,
+    "target_price": 95.4786
   },
   "WGRO": {
     "tipo": "BUY2",
@@ -3119,8 +3119,8 @@
     "entry_price": 25.58,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 27.2524,
-    "target_price": 29.2102
+    "stop_price": 27.3194,
+    "target_price": 29.0762
   },
   "WHEA": {
     "tipo": "NONE",
@@ -3128,17 +3128,17 @@
     "entry_price": 54.53,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 72.6069,
+    "stop_price": 72.5528,
     "target_price": null
   },
   "WIND": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 81.86,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 83.2825,
-    "target_price": 94.525
+    "stop_price": 83.7214,
+    "target_price": 94.6972
   },
   "WMAT": {
     "tipo": "NONE",
@@ -3146,7 +3146,7 @@
     "entry_price": 71.42,
     "entry_date": "06/05/2026",
     "entry_time": "17:59",
-    "stop_price": 72.7058,
+    "stop_price": 72.4619,
     "target_price": null
   },
   "WMGT": {
@@ -3155,17 +3155,17 @@
     "entry_price": 37.06,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 31.9703,
-    "target_price": 36.0944
+    "stop_price": 32.0801,
+    "target_price": 36.4148
   },
   "WMIB": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 56.44,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 59.5473,
-    "target_price": 64.6254
+    "stop_price": 59.7341,
+    "target_price": 65.0018
   },
   "WNAS": {
     "tipo": "BUY2",
@@ -3173,8 +3173,8 @@
     "entry_price": 34.695,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 36.5989,
-    "target_price": 41.2072
+    "stop_price": 36.7585,
+    "target_price": 41.173
   },
   "WNDE": {
     "tipo": "BUY2",
@@ -3191,7 +3191,7 @@
     "entry_price": 12.096,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 9.1725,
+    "stop_price": 9.1402,
     "target_price": null
   },
   "WNRG": {
@@ -3200,8 +3200,8 @@
     "entry_price": 60.33,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 70.1108,
-    "target_price": 76.4384
+    "stop_price": 70.2173,
+    "target_price": 76.6154
   },
   "WRNW": {
     "tipo": "NONE",
@@ -3209,7 +3209,7 @@
     "entry_price": 28.265,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 21.2715,
+    "stop_price": 21.2647,
     "target_price": null
   },
   "WRTY": {
@@ -3218,17 +3218,17 @@
     "entry_price": 34.17,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 35.9665,
-    "target_price": 36.697
+    "stop_price": 36.0144,
+    "target_price": 38.8212
   },
   "WS5X": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 43.98,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 45.4924,
-    "target_price": 47.5552
+    "stop_price": 45.5542,
+    "target_price": 47.5816
   },
   "WSLV": {
     "tipo": "NONE",
@@ -3236,44 +3236,44 @@
     "entry_price": 65.66,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 41.467,
+    "stop_price": 41.3805,
     "target_price": null
   },
   "WSPE": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 26.975,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 27.1251,
-    "target_price": 28.2648
+    "stop_price": 27.151,
+    "target_price": 28.543
   },
   "WTAI": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 90.18,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 91.6602,
-    "target_price": 98.4696
+    "stop_price": 91.931,
+    "target_price": 100.508
   },
   "WTEC": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 203.45,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 221.4151,
-    "target_price": 235.2598
+    "stop_price": 221.8248,
+    "target_price": 239.4504
   },
   "WTEL": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 73.55,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 70.7834,
-    "target_price": 87.6032
+    "stop_price": 72.5282,
+    "target_price": 84.1136
   },
   "WTI": {
     "tipo": "NONE",
@@ -3281,26 +3281,26 @@
     "entry_price": 22.7,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 25.5498,
+    "stop_price": 25.4814,
     "target_price": null
   },
   "WTRE": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 27.295,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 25.6535,
-    "target_price": 27.998
+    "stop_price": 25.8541,
+    "target_price": 28.3168
   },
   "WUTI": {
-    "tipo": "BUY1",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 61.77,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 65.0808,
-    "target_price": 68.9784
+    "stop_price": 65.1678,
+    "target_price": 68.3244
   },
   "X25E": {
     "tipo": "",
@@ -3308,7 +3308,7 @@
     "entry_price": 241.77,
     "entry_date": "21/12/2026",
     "entry_time": "23:09",
-    "stop_price": 245.0752,
+    "stop_price": 244.1077,
     "target_price": null
   },
   "XAGZ": {
@@ -3321,21 +3321,21 @@
     "target_price": null
   },
   "XAIX": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 175.25,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 200.6274,
-    "target_price": 231.3852
+    "stop_price": 202.0122,
+    "target_price": 232.6056
   },
   "XBAE": {
     "tipo": "",
-    "uscita": "USCITA",
+    "uscita": "STOP",
     "entry_price": 20.565,
     "entry_date": "03/12/2026",
     "entry_time": "12:15",
-    "stop_price": 20.6379,
+    "stop_price": 20.805,
     "target_price": null
   },
   "XBAG": {
@@ -3344,7 +3344,7 @@
     "entry_price": 33.936,
     "entry_date": "20/11/2026",
     "entry_time": "16:11",
-    "stop_price": 34.8859,
+    "stop_price": 34.8772,
     "target_price": null
   },
   "XBLC": {
@@ -3353,7 +3353,7 @@
     "entry_price": 161.43,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 165.4547,
+    "stop_price": 165.4036,
     "target_price": null
   },
   "XBNK": {
@@ -3371,7 +3371,7 @@
     "entry_price": 18.004,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 17.804,
+    "stop_price": 17.7954,
     "target_price": null
   },
   "XCS5": {
@@ -3380,7 +3380,7 @@
     "entry_price": 16.338,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 19.2047,
+    "stop_price": 19.1781,
     "target_price": null
   },
   "XCTE": {
@@ -3389,17 +3389,17 @@
     "entry_price": 31.655,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 25.6244,
+    "stop_price": 25.6155,
     "target_price": null
   },
   "XDAX": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 234.75,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 240.4406,
-    "target_price": 259.6688
+    "stop_price": 241.0488,
+    "target_price": 260.5524
   },
   "XDBC": {
     "tipo": "NONE",
@@ -3407,7 +3407,7 @@
     "entry_price": 36.49,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 32.1453,
+    "stop_price": 32.0855,
     "target_price": null
   },
   "XDEE": {
@@ -3416,35 +3416,35 @@
     "entry_price": 11.622,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 12.1863,
-    "target_price": 12.5994
+    "stop_price": 12.1898,
+    "target_price": 12.6044
   },
   "XDER": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 24.24,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 24.457,
-    "target_price": 26.746
+    "stop_price": 24.5759,
+    "target_price": 26.3282
   },
   "XDEV": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 56.24,
     "entry_date": "07/04/2026",
     "entry_time": "18:36",
-    "stop_price": 71.2396,
-    "target_price": 76.1908
+    "stop_price": 71.425,
+    "target_price": 76.51
   },
   "XDG3": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 29.395,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 39.1245,
-    "target_price": 42.336
+    "stop_price": 39.1533,
+    "target_price": 42.2184
   },
   "XDG6": {
     "tipo": "NONE",
@@ -3479,8 +3479,8 @@
     "entry_price": 28.74,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 31.2559,
-    "target_price": 31.2832
+    "stop_price": 31.26,
+    "target_price": 31.275
   },
   "XDW0": {
     "tipo": "WATCH",
@@ -3488,17 +3488,17 @@
     "entry_price": 59.1,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 68.6769,
-    "target_price": 74.9562
+    "stop_price": 68.8201,
+    "target_price": 76.3798
   },
   "XDWC": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 58.3,
     "entry_date": "04/05/2026",
     "entry_time": "18:00",
-    "stop_price": 61.8518,
-    "target_price": 70.1864
+    "stop_price": 62.0599,
+    "target_price": 70.5802
   },
   "XDWF": {
     "tipo": "WATCH",
@@ -3506,8 +3506,8 @@
     "entry_price": 37.555,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 42.2944,
-    "target_price": 44.2162
+    "stop_price": 42.3196,
+    "target_price": 44.5708
   },
   "XDWH": {
     "tipo": "NONE",
@@ -3515,17 +3515,17 @@
     "entry_price": 47.285,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 62.9989,
+    "stop_price": 62.9509,
     "target_price": null
   },
   "XDWI": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 72.56,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 74.4171,
-    "target_price": 84.4158
+    "stop_price": 74.7205,
+    "target_price": 83.629
   },
   "XDWM": {
     "tipo": "NONE",
@@ -3533,7 +3533,7 @@
     "entry_price": 68.0,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 70.0489,
+    "stop_price": 69.9061,
     "target_price": null
   },
   "XDWS": {
@@ -3542,26 +3542,26 @@
     "entry_price": 46.875,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 55.6486,
+    "stop_price": 55.5357,
     "target_price": null
   },
   "XDWT": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 108.68,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 118.3641,
-    "target_price": 126.0018
+    "stop_price": 118.5826,
+    "target_price": 127.5748
   },
   "XDWU": {
-    "tipo": "BUY1",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 42.04,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 44.2277,
-    "target_price": 47.6696
+    "stop_price": 44.2851,
+    "target_price": 46.7448
   },
   "XE01": {
     "tipo": "WATCH",
@@ -3569,8 +3569,8 @@
     "entry_price": 35.715,
     "entry_date": "03/11/2026",
     "entry_time": "17:30",
-    "stop_price": 35.8306,
-    "target_price": 35.9038
+    "stop_price": 35.8402,
+    "target_price": 35.9296
   },
   "XEON": {
     "tipo": "WATCH",
@@ -3578,17 +3578,17 @@
     "entry_price": 149.0679,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 151.2082,
-    "target_price": 151.3039
+    "stop_price": 151.228,
+    "target_price": 151.3507
   },
   "XFNT": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 40.0,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 41.9591,
-    "target_price": 45.1118
+    "stop_price": 42.053,
+    "target_price": 45.404
   },
   "XFVT": {
     "tipo": "NONE",
@@ -3596,7 +3596,7 @@
     "entry_price": 36.815,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 34.0531,
+    "stop_price": 33.9078,
     "target_price": null
   },
   "XG11": {
@@ -3605,26 +3605,26 @@
     "entry_price": 33.475,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 34.4,
+    "stop_price": 34.3628,
     "target_price": null
   },
   "XG12": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 38.795,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 36.6485,
-    "target_price": 38.198
+    "stop_price": 36.6582,
+    "target_price": 38.1786
   },
   "XGEN": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 27.94,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 41.389,
-    "target_price": 46.207
+    "stop_price": 41.7026,
+    "target_price": 45.7448
   },
   "XGLE": {
     "tipo": "",
@@ -3632,7 +3632,7 @@
     "entry_price": 217.72,
     "entry_date": "19/11/2026",
     "entry_time": "23:07",
-    "stop_price": 222.1708,
+    "stop_price": 221.9047,
     "target_price": null
   },
   "XIFE": {
@@ -3641,8 +3641,8 @@
     "entry_price": 32.415,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 34.0816,
-    "target_price": 35.9068
+    "stop_price": 34.1716,
+    "target_price": 36.3718
   },
   "XLBS": {
     "tipo": "NONE",
@@ -3650,7 +3650,7 @@
     "entry_price": 539.8,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 594.1024,
+    "stop_price": 592.9191,
     "target_price": null
   },
   "XLCS": {
@@ -3659,8 +3659,8 @@
     "entry_price": 87.85,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 89.1692,
-    "target_price": 104.3216
+    "stop_price": 90.1569,
+    "target_price": 101.7762
   },
   "XLES": {
     "tipo": "WATCH",
@@ -3668,26 +3668,26 @@
     "entry_price": 670.28,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 806.1594,
-    "target_price": 884.3412
+    "stop_price": 808.0102,
+    "target_price": 908.8396
   },
   "XLFS": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 345.38,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 406.6769,
-    "target_price": 435.1562
+    "stop_price": 406.9871,
+    "target_price": 435.4058
   },
   "XLIS": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 816.99,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 841.7708,
-    "target_price": 970.5284
+    "stop_price": 844.9202,
+    "target_price": 965.9096
   },
   "XLKS": {
     "tipo": "WATCH",
@@ -3695,8 +3695,8 @@
     "entry_price": 798.2,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 880.4859,
-    "target_price": 919.2582
+    "stop_price": 880.8859,
+    "target_price": 930.2782
   },
   "XLPE": {
     "tipo": "NONE",
@@ -3704,7 +3704,7 @@
     "entry_price": 112.34,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 118.1891,
+    "stop_price": 117.8516,
     "target_price": null
   },
   "XLPS": {
@@ -3713,17 +3713,17 @@
     "entry_price": 650.71,
     "entry_date": "30/04/2026",
     "entry_time": "17:50",
-    "stop_price": 759.0527,
-    "target_price": 803.2346
+    "stop_price": 759.1129,
+    "target_price": 794.4742
   },
   "XLUS": {
-    "tipo": "BUY2",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 564.86,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 587.9197,
-    "target_price": 640.2406
+    "stop_price": 588.306,
+    "target_price": 624.618
   },
   "XLVS": {
     "tipo": "WATCH",
@@ -3731,26 +3731,26 @@
     "entry_price": 610.38,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 824.6826,
-    "target_price": 899.1348
+    "stop_price": 825.1745,
+    "target_price": 890.681
   },
   "XLYS": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 727.17,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 765.6289,
-    "target_price": 838.4122
+    "stop_price": 766.8285,
+    "target_price": 843.903
   },
   "D5BI": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "BUY1",
+    "uscita": "",
     "entry_price": 7.875,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 8.1223,
-    "target_price": null
+    "stop_price": 7.9845,
+    "target_price": 8.259
   },
   "XMME": {
     "tipo": "NONE",
@@ -3758,7 +3758,7 @@
     "entry_price": 76.162,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 75.7243,
+    "stop_price": 75.7051,
     "target_price": null
   },
   "XMOV": {
@@ -3767,8 +3767,8 @@
     "entry_price": 115.64,
     "entry_date": "30/04/2026",
     "entry_time": "11:37",
-    "stop_price": 105.4298,
-    "target_price": 115.0604
+    "stop_price": 105.7257,
+    "target_price": 117.1986
   },
   "XNGI": {
     "tipo": "BUY2",
@@ -3776,26 +3776,26 @@
     "entry_price": 59.79,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 64.6554,
-    "target_price": 72.9492
+    "stop_price": 65.0302,
+    "target_price": 74.2696
   },
   "XNNV": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 43.535,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 51.9721,
-    "target_price": 57.2458
+    "stop_price": 52.1484,
+    "target_price": 57.3432
   },
   "XQUI": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 341.31,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 356.3952,
-    "target_price": 371.1396
+    "stop_price": 356.9653,
+    "target_price": 373.5994
   },
   "XRES": {
     "tipo": "BUY3",
@@ -3803,8 +3803,8 @@
     "entry_price": 23.16,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 25.5171,
-    "target_price": 29.2608
+    "stop_price": 25.6512,
+    "target_price": 28.5126
   },
   "XS8R": {
     "tipo": "WATCH",
@@ -3821,8 +3821,8 @@
     "entry_price": 25.445,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 25.4989,
-    "target_price": 26.1772
+    "stop_price": 25.5435,
+    "target_price": 26.628
   },
   "XSGI": {
     "tipo": "BUY1",
@@ -3830,26 +3830,26 @@
     "entry_price": 69.57,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 74.2805,
-    "target_price": 79.619
+    "stop_price": 74.4363,
+    "target_price": 79.0074
   },
   "XSMI": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 149.7,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 166.6795,
-    "target_price": 175.261
+    "stop_price": 166.7092,
+    "target_price": 171.7816
   },
   "XSX6": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 161.58,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 169.3689,
-    "target_price": 182.0022
+    "stop_price": 169.6783,
+    "target_price": 180.6034
   },
   "XT01": {
     "tipo": "WATCH",
@@ -3857,8 +3857,8 @@
     "entry_price": 57.52,
     "entry_date": "06/11/2026",
     "entry_time": "15:05",
-    "stop_price": 60.1215,
-    "target_price": 61.077
+    "stop_price": 60.1952,
+    "target_price": 60.9896
   },
   "XTC5": {
     "tipo": "",
@@ -3866,7 +3866,7 @@
     "entry_price": 28.37,
     "entry_date": "24/11/2026",
     "entry_time": "18:54",
-    "stop_price": 28.2731,
+    "stop_price": 28.2432,
     "target_price": null
   },
   "XTIP": {
@@ -3875,26 +3875,26 @@
     "entry_price": 33.865,
     "entry_date": "13/11/2026",
     "entry_time": "17:29",
-    "stop_price": 34.7604,
-    "target_price": 36.2592
+    "stop_price": 34.8994,
+    "target_price": 35.9812
   },
   "XUSA": {
-    "tipo": "NONE",
-    "uscita": "ATTENZIONE",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 27.945,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 29.584,
-    "target_price": null
+    "stop_price": 29.0978,
+    "target_price": 30.8894
   },
   "XUTC": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 129.86,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 140.9237,
-    "target_price": 149.8826
+    "stop_price": 141.1793,
+    "target_price": 152.6714
   },
   "XWTS": {
     "tipo": "BUY3",
@@ -3902,17 +3902,17 @@
     "entry_price": 29.56,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 29.2323,
-    "target_price": 34.6104
+    "stop_price": 29.5894,
+    "target_price": 33.8662
   },
   "XXSC": {
-    "tipo": "WATCH",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 71.38,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 75.2632,
-    "target_price": 81.7936
+    "stop_price": 75.5957,
+    "target_price": 82.2686
   },
   "XYP0": {
     "tipo": "WATCH",
@@ -3924,40 +3924,40 @@
     "target_price": 35.4938
   },
   "ZINC": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 9.949,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 11.5415,
-    "target_price": 13.043
+    "stop_price": 11.6088,
+    "target_price": 13.3224
   },
   "DBMFE": {
-    "tipo": "BUY3",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 118.23,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 133.7752,
-    "target_price": 141.9796
+    "stop_price": 133.9114,
+    "target_price": 140.2072
   },
   "MEUD": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 305.6,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 320.528,
-    "target_price": 343.994
+    "stop_price": 320.9285,
+    "target_price": 341.093
   },
   "WRD": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 39.946,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 43.4005,
-    "target_price": 46.936
+    "stop_price": 43.4713,
+    "target_price": 46.9474
   },
   "IB01": {
     "tipo": "WATCH",
@@ -3965,8 +3965,8 @@
     "entry_price": 120.73,
     "entry_date": "19/06/2026",
     "entry_time": "11:41",
-    "stop_price": 123.0776,
-    "target_price": 123.3848
+    "stop_price": 123.12,
+    "target_price": 123.39
   },
   "SDGPEX": {
     "tipo": "WATCH",
@@ -3974,8 +3974,8 @@
     "entry_price": 37.02,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 39.6831,
-    "target_price": 41.3688
+    "stop_price": 39.7161,
+    "target_price": 42.3678
   },
   "X13E": {
     "tipo": "WATCH",
@@ -3983,17 +3983,17 @@
     "entry_price": 173.74,
     "entry_date": "14/10/2026",
     "entry_time": "14:51",
-    "stop_price": 175.1746,
-    "target_price": 175.6408
+    "stop_price": 175.1786,
+    "target_price": 175.4228
   },
   "EM13": {
-    "tipo": "WATCH",
-    "uscita": "",
+    "tipo": "",
+    "uscita": "USCITA",
     "entry_price": 128.61,
     "entry_date": "23/12/2026",
     "entry_time": "16:59",
-    "stop_price": 128.616,
-    "target_price": 128.928
+    "stop_price": 128.6158,
+    "target_price": null
   },
   "ERNE": {
     "tipo": "",
@@ -4001,7 +4001,7 @@
     "entry_price": 101.05,
     "entry_date": "04/11/2026",
     "entry_time": "15:27",
-    "stop_price": 101.3688,
+    "stop_price": 101.3557,
     "target_price": null
   },
   "INFR": {
@@ -4010,35 +4010,35 @@
     "entry_price": 33.63,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 35.9092,
-    "target_price": 38.7166
+    "stop_price": 35.9627,
+    "target_price": 38.2946
   },
   "XDWD": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 128.792,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 140.578,
-    "target_price": 153.292
+    "stop_price": 140.9699,
+    "target_price": 152.9882
   },
   "CW8": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 641.12,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 697.7879,
-    "target_price": 759.3842
+    "stop_price": 699.8068,
+    "target_price": 761.4364
   },
   "INAA": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 114.44,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 125.0319,
-    "target_price": 135.4662
+    "stop_price": 125.3761,
+    "target_price": 136.0378
   },
   "SXLE": {
     "tipo": "WATCH",
@@ -4046,8 +4046,8 @@
     "entry_price": 38.275,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 46.1452,
-    "target_price": 50.4496
+    "stop_price": 46.2448,
+    "target_price": 51.9154
   },
   "MGIN": {
     "tipo": "NONE",
@@ -4064,8 +4064,8 @@
     "entry_price": 221.1,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 258.1197,
-    "target_price": 276.2106
+    "stop_price": 258.2053,
+    "target_price": 268.9894
   },
   "STZX": {
     "tipo": "WATCH",
@@ -4073,26 +4073,26 @@
     "entry_price": 142.14,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 153.7639,
-    "target_price": 160.8922
+    "stop_price": 153.8705,
+    "target_price": 161.639
   },
   "SWRD": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 43.04,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 46.9679,
-    "target_price": 51.0242
+    "stop_price": 47.094,
+    "target_price": 51.042
   },
   "600X": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 36.855,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 38.7139,
-    "target_price": 41.1172
+    "stop_price": 38.774,
+    "target_price": 40.907
   },
   "ADS": {
     "tipo": "NONE",
@@ -4100,7 +4100,7 @@
     "entry_price": 150.5,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 166.8435,
+    "stop_price": 166.7713,
     "target_price": null
   },
   "ADYEN": {
@@ -4109,7 +4109,7 @@
     "entry_price": 958.2,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 870.3371,
+    "stop_price": 868.1978,
     "target_price": null
   },
   "AI": {
@@ -4118,7 +4118,7 @@
     "entry_price": 177.44,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 190.434,
+    "stop_price": 189.2357,
     "target_price": null
   },
   "AIR": {
@@ -4127,17 +4127,17 @@
     "entry_price": 170.66,
     "entry_date": "29/04/2026",
     "entry_time": "11:38",
-    "stop_price": 199.6503,
-    "target_price": 231.2994
+    "stop_price": 200.5754,
+    "target_price": 225.3992
   },
   "AM": {
-    "tipo": "BUY3",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 306.6,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 357.882,
-    "target_price": 398.436
+    "stop_price": 363.9934,
+    "target_price": 390.4132
   },
   "BEI": {
     "tipo": "NONE",
@@ -4145,7 +4145,7 @@
     "entry_price": 72.7,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 80.9399,
+    "stop_price": 80.4044,
     "target_price": null
   },
   "CBK": {
@@ -4154,26 +4154,26 @@
     "entry_price": 37.37,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 32.157,
-    "target_price": 38.256
+    "stop_price": 32.1935,
+    "target_price": 38.693
   },
   "DB1": {
-    "tipo": "WATCH",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 247.9,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 317.9474,
-    "target_price": 345.1052
+    "stop_price": 318.1525,
+    "target_price": 345.895
   },
   "DSY": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY2",
+    "uscita": "",
     "entry_price": 19.11,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 23.6591,
-    "target_price": null
+    "stop_price": 23.6616,
+    "target_price": 23.9268
   },
   "DTE": {
     "tipo": "BUY3",
@@ -4181,8 +4181,8 @@
     "entry_price": 27.08,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 27.5784,
-    "target_price": 32.5632
+    "stop_price": 27.7714,
+    "target_price": 32.5972
   },
   "EL": {
     "tipo": "NONE",
@@ -4190,7 +4190,7 @@
     "entry_price": 176.9,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 170.2973,
+    "stop_price": 168.7938,
     "target_price": null
   },
   "ENR": {
@@ -4199,8 +4199,8 @@
     "entry_price": 184.94,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 132.0579,
-    "target_price": 149.2842
+    "stop_price": 132.9848,
+    "target_price": 155.7104
   },
   "HEI": {
     "tipo": "NONE",
@@ -4208,26 +4208,26 @@
     "entry_price": 195.3,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 184.4014,
+    "stop_price": 183.3525,
     "target_price": null
   },
   "HO": {
-    "tipo": "BUY1",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 238.4,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 274.3754,
-    "target_price": 300.5492
+    "stop_price": 279.0577,
+    "target_price": 302.2846
   },
   "IFX": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "BUY2",
+    "uscita": "",
     "entry_price": 38.265,
     "entry_date": "07/04/2026",
     "entry_time": "18:36",
-    "stop_price": 49.3033,
-    "target_price": null
+    "stop_price": 49.3134,
+    "target_price": 49.6182
   },
   "KNEBV": {
     "tipo": "NONE",
@@ -4235,7 +4235,7 @@
     "entry_price": 52.84,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 61.6431,
+    "stop_price": 61.3561,
     "target_price": null
   },
   "LDO": {
@@ -4244,17 +4244,17 @@
     "entry_price": 54.88,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 57.6134,
-    "target_price": 68.6432
+    "stop_price": 59.5855,
+    "target_price": 68.449
   },
   "LR": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 152.65,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 134.0545,
-    "target_price": 146.041
+    "stop_price": 134.9574,
+    "target_price": 145.7352
   },
   "MC": {
     "tipo": "NONE",
@@ -4262,17 +4262,17 @@
     "entry_price": 478.7,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 387.3223,
+    "stop_price": 385.7763,
     "target_price": null
   },
   "NOKIA": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 10.835,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 7.4931,
-    "target_price": 8.2518
+    "stop_price": 7.528,
+    "target_price": 8.272
   },
   "OR": {
     "tipo": "NONE",
@@ -4280,17 +4280,17 @@
     "entry_price": 374.45,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 467.7231,
+    "stop_price": 467.0302,
     "target_price": null
   },
   "PRX": {
-    "tipo": "BUY2",
+    "tipo": "WATCH",
     "uscita": "",
     "entry_price": 42.585,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 33.2741,
-    "target_price": 36.0818
+    "stop_price": 33.3188,
+    "target_price": 35.2124
   },
   "PRY": {
     "tipo": "NONE",
@@ -4298,7 +4298,7 @@
     "entry_price": 129.4,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 108.6078,
+    "stop_price": 108.4019,
     "target_price": null
   },
   "RACE": {
@@ -4307,17 +4307,17 @@
     "entry_price": 286.7,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 367.3215,
-    "target_price": 421.407
+    "stop_price": 368.4507,
+    "target_price": 422.1486
   },
   "RHM": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 1441.6,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 787.2128,
-    "target_price": 977.3744
+    "stop_price": 790.9138,
+    "target_price": 997.2724
   },
   "RMS": {
     "tipo": "NONE",
@@ -4325,26 +4325,26 @@
     "entry_price": 1705.0,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 1254.1583,
+    "stop_price": 1240.3242,
     "target_price": null
   },
   "SAF": {
-    "tipo": "BUY1",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 299.4,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 308.1385,
-    "target_price": 377.323
+    "stop_price": 311.8984,
+    "target_price": 366.2032
   },
   "SAP": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 149.4,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 191.0606,
-    "target_price": 192.7988
+    "stop_price": 191.073,
+    "target_price": 198.474
   },
   "SHL": {
     "tipo": "BUY3",
@@ -4352,8 +4352,8 @@
     "entry_price": 33.55,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 44.2295,
-    "target_price": 50.441
+    "stop_price": 44.3871,
+    "target_price": 49.9158
   },
   "SIE": {
     "tipo": "WATCH",
@@ -4361,17 +4361,17 @@
     "entry_price": 254.4,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 264.8475,
-    "target_price": 265.005
+    "stop_price": 264.8534,
+    "target_price": 265.2932
   },
   "SRT": {
-    "tipo": "WATCH",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 176.2,
     "entry_date": "05/05/2026",
     "entry_time": "17:58",
-    "stop_price": 230.5861,
-    "target_price": 267.8278
+    "stop_price": 231.3553,
+    "target_price": 264.7894
   },
   "SU": {
     "tipo": "NONE",
@@ -4379,53 +4379,53 @@
     "entry_price": 284.3,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 237.5966,
+    "stop_price": 237.5548,
     "target_price": null
   },
   "UCG": {
-    "tipo": "WATCH",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 67.87,
     "entry_date": "05/05/2026",
     "entry_time": "11:15",
-    "stop_price": 78.4517,
-    "target_price": 88.4066
+    "stop_price": 78.9638,
+    "target_price": 90.1424
   },
   "UMG": {
-    "tipo": "BUY2",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 19.22,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 17.4603,
-    "target_price": 20.5344
+    "stop_price": 17.5134,
+    "target_price": 20.2032
   },
   "BAYN": {
-    "tipo": "WATCH",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 37.7,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 54.6097,
-    "target_price": 57.1606
+    "stop_price": 54.6363,
+    "target_price": 56.8674
   },
   "CSUS": {
-    "tipo": "BUY2",
+    "tipo": "BUY3",
     "uscita": "",
     "entry_price": 637.21,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 701.1053,
-    "target_price": 764.5994
+    "stop_price": 703.1976,
+    "target_price": 764.7948
   },
   "LITU": {
-    "tipo": "NONE",
-    "uscita": "USCITA",
+    "tipo": "WATCH",
+    "uscita": "",
     "entry_price": 12.964,
     "entry_date": "24/04/2026",
     "entry_time": "11:07",
-    "stop_price": 9.2153,
-    "target_price": null
+    "stop_price": 9.218,
+    "target_price": 9.308
   },
   "SGBS": {
     "tipo": "NONE",
@@ -4433,17 +4433,17 @@
     "entry_price": 383.97,
     "entry_date": "07/05/2026",
     "entry_time": "11:48",
-    "stop_price": 333.2099,
+    "stop_price": 332.4408,
     "target_price": null
   },
   "SXLU": {
-    "tipo": "BUY2",
+    "tipo": "BUY1",
     "uscita": "",
     "entry_price": 49.0,
     "entry_date": "07/05/2026",
     "entry_time": "12:04",
-    "stop_price": 51.0448,
-    "target_price": 55.3204
+    "stop_price": 51.0887,
+    "target_price": 54.5126
   },
   "IMEU": {
     "tipo": "WATCH",
@@ -4451,8 +4451,8 @@
     "entry_price": 39.045,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 40.309,
-    "target_price": 43.012
+    "stop_price": 40.3718,
+    "target_price": 42.6314
   },
   "ASML": {
     "tipo": "NONE",
@@ -4460,17 +4460,17 @@
     "entry_price": 1181.0,
     "entry_date": "06/05/2026",
     "entry_time": "11:48",
-    "stop_price": 1213.6096,
+    "stop_price": 1211.0906,
     "target_price": null
   },
   "CBUH": {
-    "tipo": "WATCH",
+    "tipo": "BUY2",
     "uscita": "",
     "entry_price": 6.62,
     "entry_date": "04/05/2026",
     "entry_time": "11:49",
-    "stop_price": 6.7172,
-    "target_price": 7.2446
+    "stop_price": 6.7351,
+    "target_price": 7.2718
   },
   "EHYA": {
     "tipo": "WATCH",
@@ -4478,7 +4478,7 @@
     "entry_price": 5.759,
     "entry_date": "16/12/2026",
     "entry_time": "23:08",
-    "stop_price": 5.7591,
-    "target_price": 5.8878
+    "stop_price": 5.7632,
+    "target_price": 5.8646
   }
 }
